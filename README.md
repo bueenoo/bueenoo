@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7B2FFF,100:00E5FF&height=210&section=header&text=UANDERSON%20BUENO&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Software%20Engineering%20Student%20//%20Python%20·%20SQL%20·%20Web&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Uanderson Bueno" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7B2FFF,100:00E5FF&height=210&section=header&text=UANDERSON%20BUENO&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Software%20Engineering%20Student%20//%20Java%20·%20C%23%20·%20Python%20·%20SQL&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Uanderson Bueno" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7B2FFF,100:FF2E97&height=3" width="100%" alt="" />
 
@@ -22,16 +22,16 @@ root@bueenoo:~$ ./boot --profile uanderson
   [ OK ]  core.identity ............ Uanderson Bueno
   [ OK ]  core.location ............ Buenos Aires · Argentina
   [ OK ]  core.status .............. Estudiante de Ing. de Software · Infnet
-  [ OK ]  lang.runtime ............. python3 · sql · html
+  [ OK ]  lang.runtime ............. java · c# · python3 · sql
   [ OK ]  lang.human ............... pt-BR (nativo) · es-AR (profesional) · en (básico)
-  [ .. ]  focus.current ............ apps y sitios de facturación y ventas para pymes
+  [ .. ]  focus.current ............ buscando pasantía / trainee · datos · backend · soporte IT
 
   >> sistema en línea. bienvenido / bem-vindo.
 ```
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&height=60&lines=%3E+Construyendo+software+para+peque%C3%B1as+empresas;%3E+Construindo+software+para+pequenas+empresas;%3E+Python+%C2%B7+SQL+%C2%B7+HTML+%C2%B7+Git;%3E+Facturaci%C3%B3n+%7C+Ventas+%7C+Automatizaci%C3%B3n" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&height=60&lines=%3E+Buscando+pasant%C3%ADa+%2F+trainee+en+IT;%3E+Java+%C2%B7+C%23+%C2%B7+Python+%C2%B7+SQL;%3E+Backend+%7C+Datos+%7C+Soporte+IT;%3E+Biling%C3%BCe+PT+%2F+ES" alt="typing" />
 
 <br />
 
@@ -60,36 +60,36 @@ root@bueenoo:~$ ./boot --profile uanderson
 
 ### `> whoami`
 
-Soy **Uanderson Bueno**, estudiante de **Ingeniería de Software** en el Instituto Infnet y desarrollador en formación radicado en **Buenos Aires**.
+Soy **Uanderson Bueno**, estudiante de **Ingeniería de Software** en el Instituto Infnet y busco mi **primera pasantía o posición trainee** en datos, backend o soporte IT.
 
-Vengo de más de 10 años en soporte técnico de IT, ventas y administración — y esa historia es hoy mi ventaja: sé cómo trabaja un negocio pequeño por dentro, qué le duele y qué necesita facturar más rápido.
+Mi primer trabajo fue como técnico de soporte IT. Después pasé años en atención al cliente, ventas y administración en entornos bilingües, y eso me dejó algo que no se aprende programando: entender qué necesita la persona del otro lado y resolver cada caso hasta el final. Hoy vuelvo a la tecnología para quedarme.
 
-Ahora construyo lo que antes vendía: **sitios y aplicaciones de facturación y ventas para pequeñas empresas**, con Python en el backend, SQL para los datos y HTML para la interfaz.
+Ya aprobé el bloque de **Fundamentos del Procesamiento de Datos** (Python, SQL, modelado relacional, Looker Studio) y estoy cursando **Desarrollo Back-End con Java y C#**. Todo lo que hago en la facultad está publicado acá.
 
 ```yaml
 nombre:      Uanderson Bueno
 ubicación:   Buenos Aires, Argentina
 estudia:     Ingeniería de Software · Instituto Infnet
-construye:   apps de facturación y ventas para pymes
-aprende:     Python orientado a datos · SQL · modelado relacional
+aprobado:    Fundamentos del Procesamiento de Datos (Python · SQL · Looker Studio)
+cursando:    Desarrollo Back-End (Java · C# · .NET · UML)
 idiomas:     portugués (nativo) · español (profesional) · inglés (básico)
-disponible:  posiciones junior · prácticas rentadas · presencial o híbrido
+busca:       pasantía · trainee · junior · presencial, híbrido o remoto
 ```
 
 ### `> stack --core`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,sqlite,html,css,git,github&theme=dark&perline=8" alt="stack" />
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,postgres,mysql,git,github,idea,visualstudio&theme=dark&perline=10" alt="stack" />
 
 </div>
 
 | Capa | Tecnologías |
 |:--|:--|
-| **Lenguajes** | ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00E5FF) |
-| **Datos** | ![Modelado relacional](https://img.shields.io/badge/Modelado_Relacional-0D1117?style=flat-square&logo=databricks&logoColor=7B2FFF) ![DER](https://img.shields.io/badge/DER_·_Normalización-0D1117?style=flat-square&logo=dbeaver&logoColor=7B2FFF) ![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=7B2FFF) |
-| **Herramientas** | ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=FF2E97) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FF2E97) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=FF2E97) ![Excel](https://img.shields.io/badge/Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=FF2E97) |
-| **Infra & bots** | ![Linux](https://img.shields.io/badge/Servidores_Dedicados-0D1117?style=flat-square&logo=linux&logoColor=00E5FF) ![Discord](https://img.shields.io/badge/Discord_API-0D1117?style=flat-square&logo=discord&logoColor=00E5FF) ![APIs](https://img.shields.io/badge/Consumo_de_APIs-0D1117?style=flat-square&logo=fastapi&logoColor=00E5FF) |
+| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00E5FF) ![C#](https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=00E5FF) ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF) |
+| **Backend** | ![POO](https://img.shields.io/badge/POO_·_Herencia_·_Interfaces-0D1117?style=flat-square&logo=openjdk&logoColor=7B2FFF) ![.NET](https://img.shields.io/badge/.NET_10-0D1117?style=flat-square&logo=dotnet&logoColor=7B2FFF) ![UML](https://img.shields.io/badge/UML_·_Casos_de_uso-0D1117?style=flat-square&logo=diagramsdotnet&logoColor=7B2FFF) ![APIs](https://img.shields.io/badge/APIs_·_JSON-0D1117?style=flat-square&logo=fastapi&logoColor=7B2FFF) |
+| **Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_·_MySQL-0D1117?style=flat-square&logo=postgresql&logoColor=FF2E97) ![Modelado](https://img.shields.io/badge/DER_·_Normalización_·_JOINs-0D1117?style=flat-square&logo=dbeaver&logoColor=FF2E97) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-0D1117?style=flat-square&logo=looker&logoColor=FF2E97) |
+| **Herramientas** | ![Git](https://img.shields.io/badge/Git_·_GitHub-0D1117?style=flat-square&logo=git&logoColor=00E5FF) ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=flat-square&logo=intellijidea&logoColor=00E5FF) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-0D1117?style=flat-square&logo=visualstudio&logoColor=00E5FF) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=00E5FF) |
 
 ### `> ls ./proyectos`
 
@@ -97,25 +97,24 @@ disponible:  posiciones junior · prácticas rentadas · presencial o híbrido
 <tr>
 <td width="50%" valign="top">
 
-#### `[01] FACTURADOR PYME`
-> Sistema de facturación para pequeños comercios: emisión de comprobantes, clientes, productos y reportes de venta.
+#### `[01] INFNET · ING. DE SOFTWARE`
+> Mis trabajos prácticos de la facultad: 3 TPs en Java y 3 en C#, de los fundamentos a la programación orientada a objetos (herencia, interfaces, excepciones, eventos, lambdas, archivos). Cada uno con README y listo para ejecutar.
 
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF)
-![SQL](https://img.shields.io/badge/-SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF)
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=flat-square&logo=html5&logoColor=00E5FF)
+![Java](https://img.shields.io/badge/-Java-0D1117?style=flat-square&logo=openjdk&logoColor=00E5FF)
+![C#](https://img.shields.io/badge/-C%23-0D1117?style=flat-square&logo=dotnet&logoColor=00E5FF)
 
-`estado: en construcción` · [**Ver repo →**](https://github.com/bueenoo)
+`estado: actualizado cada TP` · [**Ver repo →**](https://github.com/bueenoo/infnet-engenharia-software)
 
 </td>
 <td width="50%" valign="top">
 
-#### `[02] CONTROL DE VENTAS`
-> Panel de ventas diarias con carga de operaciones, cálculo de totales y exportación de reportes para el dueño del negocio.
+#### `[02] BIBLIOTECA UNIVERSITARIA`
+> Proyecto de Bloco de Back-End: requisitos, casos de uso y diagrama UML de un sistema de biblioteca, que evoluciona de programa de consola a servicio con API y base de datos (enfoque *Spec-First*).
 
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=7B2FFF)
-![SQLite](https://img.shields.io/badge/-SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=7B2FFF)
+![C#](https://img.shields.io/badge/-.NET_10-0D1117?style=flat-square&logo=dotnet&logoColor=7B2FFF)
+![UML](https://img.shields.io/badge/-UML-0D1117?style=flat-square&logo=diagramsdotnet&logoColor=7B2FFF)
 
-`estado: en construcción` · [**Ver repo →**](https://github.com/bueenoo)
+`estado: en curso` · [**Ver proyecto →**](https://github.com/bueenoo/infnet-engenharia-software/tree/main/projeto-de-bloco-backend)
 
 </td>
 </tr>
@@ -123,41 +122,38 @@ disponible:  posiciones junior · prácticas rentadas · presencial o híbrido
 <td width="50%" valign="top">
 
 #### `[03] BOT DE DISCORD`
-> Bot en Python que automatiza tareas de comunidad: comandos personalizados, respuestas automáticas y mensajes programados.
+> Bot en Python integrado con la API de Discord que automatiza tareas de una comunidad online: comandos personalizados, respuestas automáticas y mensajes programados.
 
 ![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=FF2E97)
 ![Discord](https://img.shields.io/badge/-Discord_API-0D1117?style=flat-square&logo=discord&logoColor=FF2E97)
 
-`estado: activo` · [**Ver repo →**](https://github.com/bueenoo)
+`estado: en uso`
 
 </td>
 <td width="50%" valign="top">
 
-#### `[04] SERVIDORES DAYZ`
-> Administración de servidores dedicados: configuración, mods, backups, monitoreo y soporte a la comunidad de jugadores.
+#### `[04] SERVIDORES DEDICADOS DAYZ`
+> Administración de servidores de juego con usuarios reales: instalación, configuración, mods, backups, monitoreo y resolución de fallos.
 
-![Linux](https://img.shields.io/badge/-Servidor_Dedicado-0D1117?style=flat-square&logo=linux&logoColor=00E5FF)
-![Config](https://img.shields.io/badge/-Config_·_Backups-0D1117?style=flat-square&logo=gnubash&logoColor=00E5FF)
+![Servidor](https://img.shields.io/badge/-Servidor_Dedicado-0D1117?style=flat-square&logo=linux&logoColor=00E5FF)
+![Soporte](https://img.shields.io/badge/-Soporte_·_Backups-0D1117?style=flat-square&logo=gnubash&logoColor=00E5FF)
 
-`estado: en curso` · [**Ver repo →**](https://github.com/bueenoo)
+`estado: experiencia práctica`
 
 </td>
 </tr>
 </table>
 
-### `> cat objetivos_2026.log`
+### `> cat progreso_infnet.log`
 
 ```bash
-uanderson@dev:~$ roadmap --year 2026
+uanderson@dev:~$ infnet --progreso
 
-  [██████████░░░░░░░░░░]  50%   Python orientado a datos
-  [████████████░░░░░░░░]  60%   SQL · consultas, JOIN, agregaciones
-  [██████████████░░░░░░]  70%   Modelado relacional · DER · normalización
-  [██████░░░░░░░░░░░░░░]  30%   Desarrollo web · HTML/CSS
-  [████░░░░░░░░░░░░░░░░]  20%   Framework backend (Flask / FastAPI)
-  [██░░░░░░░░░░░░░░░░░░]  10%   Inglés técnico
-
-
+  [████████████████████]  OK     Fundamentos del Procesamiento de Datos
+                                 Python · SQL · Modelado relacional · Looker Studio
+  [██████████░░░░░░░░░░]  ..     Desarrollo Back-End
+                                 Java · C# · POO · UML · API y persistencia
+  [░░░░░░░░░░░░░░░░░░░░]  next   Inglés técnico · Framework web (Spring / ASP.NET)
 ```
 
 <div align="center">
@@ -174,36 +170,36 @@ uanderson@dev:~$ roadmap --year 2026
 
 ### `> whoami`
 
-Sou o **Uanderson Bueno**, estudante de **Engenharia de Software** no Instituto Infnet e desenvolvedor em formação morando em **Buenos Aires**.
+Sou o **Uanderson Bueno**, estudante de **Engenharia de Software** no Instituto Infnet, e busco meu **primeiro estágio ou vaga de trainee** em dados, backend ou suporte de TI.
 
-Venho de mais de 10 anos em suporte técnico de TI, vendas e administração — e hoje isso é a minha vantagem: eu sei como um negócio pequeno funciona por dentro, o que trava o dia a dia e o que ele precisa pra faturar mais rápido.
+Meu primeiro trabalho foi como técnico de suporte de TI. Depois passei anos em atendimento ao cliente, vendas e administração em ambientes bilíngues, e isso me deu algo que não se aprende programando: entender o que a pessoa do outro lado precisa e resolver cada caso até o fim. Hoje eu volto para a tecnologia para ficar.
 
-Agora eu construo o que antes eu vendia: **sites e aplicativos de faturamento e vendas para pequenas empresas**, com Python no backend, SQL para os dados e HTML na interface.
+Já fui aprovado no bloco de **Fundamentos do Processamento de Dados** (Python, SQL, modelagem relacional, Looker Studio) e estou cursando **Desenvolvimento Back-End com Java e C#**. Tudo o que faço na faculdade está publicado aqui.
 
 ```yaml
 nome:         Uanderson Bueno
 localização:  Buenos Aires, Argentina
 estuda:       Engenharia de Software · Instituto Infnet
-constrói:     apps de faturamento e vendas para pequenas empresas
-aprende:      Python voltado a dados · SQL · modelagem relacional
+aprovado:     Fundamentos do Processamento de Dados (Python · SQL · Looker Studio)
+cursando:     Desenvolvimento Back-End (Java · C# · .NET · UML)
 idiomas:      português (nativo) · espanhol (profissional) · inglês (básico)
-disponível:   vagas júnior · estágio remunerado · presencial ou híbrido
+busca:        estágio · trainee · júnior · presencial, híbrido ou remoto
 ```
 
 ### `> stack --core`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,sqlite,html,css,git,github&theme=dark&perline=8" alt="stack" />
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,postgres,mysql,git,github,idea,visualstudio&theme=dark&perline=10" alt="stack" />
 
 </div>
 
 | Camada | Tecnologias |
 |:--|:--|
-| **Linguagens** | ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00E5FF) |
-| **Dados** | ![Modelagem relacional](https://img.shields.io/badge/Modelagem_Relacional-0D1117?style=flat-square&logo=databricks&logoColor=7B2FFF) ![DER](https://img.shields.io/badge/DER_·_Normalização-0D1117?style=flat-square&logo=dbeaver&logoColor=7B2FFF) ![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=7B2FFF) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=FF2E97) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FF2E97) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=FF2E97) ![Excel](https://img.shields.io/badge/Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=FF2E97) |
-| **Infra & bots** | ![Linux](https://img.shields.io/badge/Servidores_Dedicados-0D1117?style=flat-square&logo=linux&logoColor=00E5FF) ![Discord](https://img.shields.io/badge/Discord_API-0D1117?style=flat-square&logo=discord&logoColor=00E5FF) ![APIs](https://img.shields.io/badge/Consumo_de_APIs-0D1117?style=flat-square&logo=fastapi&logoColor=00E5FF) |
+| **Linguagens** | ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00E5FF) ![C#](https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=00E5FF) ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF) |
+| **Backend** | ![POO](https://img.shields.io/badge/POO_·_Herança_·_Interfaces-0D1117?style=flat-square&logo=openjdk&logoColor=7B2FFF) ![.NET](https://img.shields.io/badge/.NET_10-0D1117?style=flat-square&logo=dotnet&logoColor=7B2FFF) ![UML](https://img.shields.io/badge/UML_·_Casos_de_uso-0D1117?style=flat-square&logo=diagramsdotnet&logoColor=7B2FFF) ![APIs](https://img.shields.io/badge/APIs_·_JSON-0D1117?style=flat-square&logo=fastapi&logoColor=7B2FFF) |
+| **Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_·_MySQL-0D1117?style=flat-square&logo=postgresql&logoColor=FF2E97) ![Modelagem](https://img.shields.io/badge/DER_·_Normalização_·_JOINs-0D1117?style=flat-square&logo=dbeaver&logoColor=FF2E97) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-0D1117?style=flat-square&logo=looker&logoColor=FF2E97) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git_·_GitHub-0D1117?style=flat-square&logo=git&logoColor=00E5FF) ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=flat-square&logo=intellijidea&logoColor=00E5FF) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-0D1117?style=flat-square&logo=visualstudio&logoColor=00E5FF) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=00E5FF) |
 
 ### `> ls ./projetos`
 
@@ -211,25 +207,24 @@ disponível:   vagas júnior · estágio remunerado · presencial ou híbrido
 <tr>
 <td width="50%" valign="top">
 
-#### `[01] FATURADOR PME`
-> Sistema de faturamento para pequenos comércios: emissão de notas, clientes, produtos e relatórios de venda.
+#### `[01] INFNET · ENG. DE SOFTWARE`
+> Meus trabalhos práticos da faculdade: 3 TPs em Java e 3 em C#, dos fundamentos à orientação a objetos (herança, interfaces, exceções, eventos, lambdas, arquivos). Cada um com README e pronto para rodar.
 
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF)
-![SQL](https://img.shields.io/badge/-SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF)
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=flat-square&logo=html5&logoColor=00E5FF)
+![Java](https://img.shields.io/badge/-Java-0D1117?style=flat-square&logo=openjdk&logoColor=00E5FF)
+![C#](https://img.shields.io/badge/-C%23-0D1117?style=flat-square&logo=dotnet&logoColor=00E5FF)
 
-`status: em construção` · [**Ver repo →**](https://github.com/bueenoo)
+`status: atualizado a cada TP` · [**Ver repo →**](https://github.com/bueenoo/infnet-engenharia-software)
 
 </td>
 <td width="50%" valign="top">
 
-#### `[02] CONTROLE DE VENDAS`
-> Painel de vendas diárias com lançamento de operações, cálculo de totais e exportação de relatórios para o dono do negócio.
+#### `[02] BIBLIOTECA UNIVERSITÁRIA`
+> Projeto de Bloco de Back-End: requisitos, casos de uso e diagrama UML de um sistema de biblioteca, que evolui de programa de console para serviço com API e banco de dados (abordagem *Spec-First*).
 
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=7B2FFF)
-![SQLite](https://img.shields.io/badge/-SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=7B2FFF)
+![C#](https://img.shields.io/badge/-.NET_10-0D1117?style=flat-square&logo=dotnet&logoColor=7B2FFF)
+![UML](https://img.shields.io/badge/-UML-0D1117?style=flat-square&logo=diagramsdotnet&logoColor=7B2FFF)
 
-`status: em construção` · [**Ver repo →**](https://github.com/bueenoo)
+`status: em andamento` · [**Ver projeto →**](https://github.com/bueenoo/infnet-engenharia-software/tree/main/projeto-de-bloco-backend)
 
 </td>
 </tr>
@@ -237,41 +232,38 @@ disponível:   vagas júnior · estágio remunerado · presencial ou híbrido
 <td width="50%" valign="top">
 
 #### `[03] BOT DE DISCORD`
-> Bot em Python que automatiza tarefas da comunidade: comandos personalizados, respostas automáticas e mensagens agendadas.
+> Bot em Python integrado à API do Discord que automatiza tarefas de uma comunidade online: comandos personalizados, respostas automáticas e mensagens agendadas.
 
 ![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=FF2E97)
 ![Discord](https://img.shields.io/badge/-Discord_API-0D1117?style=flat-square&logo=discord&logoColor=FF2E97)
 
-`status: ativo` · [**Ver repo →**](https://github.com/bueenoo)
+`status: em uso`
 
 </td>
 <td width="50%" valign="top">
 
-#### `[04] SERVIDORES DAYZ`
-> Administração de servidores dedicados: configuração, mods, backups, monitoramento e suporte à comunidade de jogadores.
+#### `[04] SERVIDORES DEDICADOS DAYZ`
+> Administração de servidores de jogo com usuários reais: instalação, configuração, mods, backups, monitoramento e resolução de falhas.
 
-![Linux](https://img.shields.io/badge/-Servidor_Dedicado-0D1117?style=flat-square&logo=linux&logoColor=00E5FF)
-![Config](https://img.shields.io/badge/-Config_·_Backups-0D1117?style=flat-square&logo=gnubash&logoColor=00E5FF)
+![Servidor](https://img.shields.io/badge/-Servidor_Dedicado-0D1117?style=flat-square&logo=linux&logoColor=00E5FF)
+![Suporte](https://img.shields.io/badge/-Suporte_·_Backups-0D1117?style=flat-square&logo=gnubash&logoColor=00E5FF)
 
-`status: em andamento` · [**Ver repo →**](https://github.com/bueenoo)
+`status: experiência prática`
 
 </td>
 </tr>
 </table>
 
-### `> cat objetivos_2026.log`
+### `> cat progresso_infnet.log`
 
 ```bash
-uanderson@dev:~$ roadmap --year 2026
+uanderson@dev:~$ infnet --progresso
 
-  [██████████░░░░░░░░░░]  50%   Python voltado a dados
-  [████████████░░░░░░░░]  60%   SQL · consultas, JOIN, agregações
-  [██████████████░░░░░░]  70%   Modelagem relacional · DER · normalização
-  [██████░░░░░░░░░░░░░░]  30%   Desenvolvimento web · HTML/CSS
-  [████░░░░░░░░░░░░░░░░]  20%   Framework backend (Flask / FastAPI)
-  [██░░░░░░░░░░░░░░░░░░]  10%   Inglês técnico
-
-
+  [████████████████████]  OK     Fundamentos do Processamento de Dados
+                                 Python · SQL · Modelagem relacional · Looker Studio
+  [██████████░░░░░░░░░░]  ..     Desenvolvimento Back-End
+                                 Java · C# · POO · UML · API e persistência
+  [░░░░░░░░░░░░░░░░░░░░]  next   Inglês técnico · Framework web (Spring / ASP.NET)
 ```
 
 <div align="center">
@@ -322,8 +314,8 @@ uanderson@dev:~$ roadmap --year 2026
 ```console
 root@bueenoo:~$ status
 
-  ▸ abierto a oportunidades junior y prácticas rentadas
-  ▸ aberto a vagas júnior e estágio remunerado
+  ▸ buscando pasantía · trainee · junior en IT
+  ▸ buscando estágio · trainee · júnior em TI
   ▸ Buenos Aires · presencial · híbrido · remoto
 
   connection established. _
